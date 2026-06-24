@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/c93d7cfc40.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="nov.css">
+    <title>Novidades | BondeGames</title>
+</head>
+<body>
+    <header>
+        <div class="menu-content">
+            <h1 class="logo">BondeGames</h1>
+            <nav class="header-menu">
+                <ul class="list-itens">
+                    <li><a href="index.html">LOBBY</a></li>
+                    <li><a href="servicos.html">NOVIDADES</a></li>
+                    <li><a href="loja.html">LOJA</a></li>
+                    <li><a href="contatos.html">SUPORTE</a></li>
+                    <li><a href="avaliacoes.html">FEEDBACK</a></li>
+                    <li class="cart-trigger" id="cartTrigger">
+                        <a href="#" aria-label="Abrir carrinho"><i class="fa-solid fa-cart-shopping"></i></a>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </li>
+                    <li><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a></li>
+                    <li><a href="#" aria-label="Instagram"><i class="fa-brands fa-square-instagram"></i></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="novidades-main">
+        <section class="novidades-hero">
+            <h1> Novidades da Loja</h1>
+            <p>Promoções, lançamentos e jogos grátis toda semana.</p>
+        </section>
+        <div class="novidades-container">
+            <h2 class="section-title"> Promoções</h2>
+            <div class="cards novidades-cards">
+                <div class="card"><img src="img/re4.jpg" alt="Controle de videogame"><div class="card-content"><span class="badge promo">-70% OFF</span><h3>Resident Evil 4 Remake</h3><p>De R$ 199,90 por apenas R$ 59,97 durante esta semana.</p><a href="loja.html" class="btn">Ver Oferta</a></div></div>
+                <div class="card"><img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8" alt="Pessoa jogando videogame"><div class="card-content"><span class="badge promo">-80% OFF</span><h3>FC EA 26</h3><p>Aproveite descontos especiais em um dos jogos mais vendidos.</p><a href="loja.html" class="btn">Ver Oferta</a></div></div>
+            </div>
+            <h2 class="section-title"> Lançamentos</h2>
+            <div class="cards novidades-cards">
+                <div class="card"><img src="img/gta6.jpg" alt="Setup gamer"><div class="card-content"><span class="badge launch">NOVO</span><h3>Grand Theft Auto VI</h3><p>Compre o jogo mais esperado na sua pré-venda.</p><a href="loja.html" class="btn">Saiba Mais</a></div></div>
+                <div class="card"><img src="img/66.webp" alt="Controle gamer"><div class="card-content"><span class="badge launch">NOVO</span><h3>UFC 6</h3><p>Nova geração de lutas com gráficos realistas.</p><a href="loja.html" class="btn">Saiba Mais</a></div></div>
+            </div>
+            <h2 class="section-title"> Jogos Grátis</h2>
+            <div class="cards novidades-cards">
+                <div class="card"><img src="img/fort.webp" alt="Teclado gamer"><div class="card-content"><span class="badge free">GRÁTIS</span><h3>Fortnite</h3><p>Resgate este jogo gratuitamente.</p><a href="loja.html" class="btn">Resgatar</a></div></div>
+                <div class="card"><img src="img/rl.jpeg" alt="Pessoa usando controle"><div class="card-content"><span class="badge free">GRÁTIS</span><h3>Rocket League</h3><p>Disponível gratuitamente por tempo ilimitado.</p><a href="loja.html" class="btn">Resgatar</a></div></div>
+            </div>
+        </div>
+    </main>
+
+    <div class="carrinho-sidemenu" id="carrinhoMenu">
+        <div class="carrinho-header">
+            <h2>Carrinho</h2>
+            <button class="btn-close-carrinho" id="closeCart" aria-label="Fechar carrinho">&times;</button>
+        </div>
+        <div class="carrinho-itens" id="carrinhoItens">
+            <p class="cart-empty-msg">O seu carrinho está vazio.</p>
+        </div>
+        <div class="carrinho-footer">
+            <div class="carrinho-total">
+                <span>Total:</span>
+                <span id="carrinhoTotal">R$ 0,00</span>
+            </div>
+            <button class="btn-finalizar" id="btnFinalizar">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <p class="footer-logo">BondeGames</p>
+                <p class="footer-tagline">O Melhor site para Comprar os Melhores Jogos<br>Com Os Melhores Preços.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Links Rápidos</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Lobby</a></li>
+                    <li><a href="servicos.html">Novidades</a></li>
+                    <li><a href="loja.html">Loja</a></li>
+                    <li><a href="contatos.html">Suporte</a></li>
+                    <li><a href="avaliacoes.html">Feedback</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Siga-nos</h4>
+                <div class="footer-social">
+                    <a href="#" class="footer-social-btn"><i class="fa-brands fa-square-instagram"></i> Instagram</a>
+                    <a href="#" class="footer-social-btn"><i class="fa-brands fa-facebook"></i> Facebook</a>
+                    <a href="#" class="footer-social-btn"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                </div>
+                <div class="footer-address">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Av. Sete de Setembro, 4782<br>Batel, Curitiba – PR<br>CEP 80240-000</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Copyright &copy; 2026 BondeGames — Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

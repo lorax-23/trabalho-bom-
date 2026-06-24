@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/c93d7cfc40.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    <title>Suporte | BondeGames</title>
+</head>
+<body>
+    <header>
+        <div class="menu-content">
+            <h1 class="logo">BondeGames</h1>
+            <nav class="header-menu">
+                <ul class="list-itens">
+                    <li><a href="index.html">LOBBY</a></li>
+                    <li><a href="servicos.html">NOVIDADES</a></li>
+                    <li><a href="loja.html">LOJA</a></li>
+                    <li><a href="contatos.html">SUPORTE</a></li>
+                    <li><a href="avaliacoes.html">FEEDBACK</a></li>
+                    <li class="cart-trigger" id="cartTrigger">
+                        <a href="#" aria-label="Abrir carrinho"><i class="fa-solid fa-cart-shopping"></i></a>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </li>
+                    <li><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a></li>
+                    <li><a href="#" aria-label="Instagram"><i class="fa-brands fa-square-instagram"></i></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-main contatos-main">
+        <div class="page-content wide-content">
+            <h1 class="page-title">Suporte</h1>
+            <p class="page-subtitle">Estamos aqui para ajudar. Envie-nos uma mensagem ou visite-nos pessoalmente.</p>
+            <div class="contatos-grid">
+                <div class="info-contacto">
+                    <div class="info-item"><div class="info-icon"><i class="fa-solid fa-location-dot"></i></div><div><h4>Local</h4><p>Rua do BondeGames, 769<br>Hexa, Brasil</p></div></div>
+                    <div class="info-item"><div class="info-icon"><i class="fa-solid fa-phone"></i></div><div><h4>Telefone</h4><p>+55 4002-8922</p></div></div>
+                    <div class="info-item"><div class="info-icon"><i class="fa-solid fa-envelope"></i></div><div><h4>E-mail</h4><p>geral@bondegames.pt</p></div></div>
+                    <div class="info-item"><div class="info-icon"><i class="fa-solid fa-clock"></i></div><div><h4>Horário de Funcionamento</h4><p>Seg – Sex: 06:00 – 23:00<br>Sábado: 08:00 – 20:00<br>Domingo: 09:00 – 14:00</p></div></div>
+                    <div class="social-links">
+                        <a href="#" class="social-btn"><i class="fa-brands fa-facebook"></i> Facebook</a>
+                        <a href="#" class="social-btn"><i class="fa-brands fa-square-instagram"></i> Instagram</a>
+                    </div>
+                </div>
+                <form class="form-contacto" id="formContato">
+                    <div class="form-group"><label for="c-nome"><i class="fa-solid fa-user"></i> Nome</label><input type="text" id="c-nome" name="nome" placeholder="O seu nome" required></div>
+                    <div class="form-group"><label for="c-email"><i class="fa-solid fa-envelope"></i> E-mail</label><input type="email" id="c-email" name="email" placeholder="email@exemplo.com" required></div>
+                    <div class="form-group"><label for="c-assunto"><i class="fa-solid fa-tag"></i> Assunto</label><input type="text" id="c-assunto" name="assunto" placeholder="Como podemos ajudar?" required></div>
+                    <div class="form-group"><label for="c-mensagem"><i class="fa-solid fa-message"></i> Mensagem</label><textarea id="c-mensagem" name="mensagem" rows="5" placeholder="Escreva a sua mensagem..." required></textarea></div>
+                    <button type="submit" class="form-btn"><i class="fa-solid fa-paper-plane"></i> Enviar Mensagem</button>
+                    <div id="feedbackContato" class="hidden">Mensagem enviada!</div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <div class="carrinho-sidemenu" id="carrinhoMenu">
+        <div class="carrinho-header">
+            <h2>Carrinho</h2>
+            <button class="btn-close-carrinho" id="closeCart" aria-label="Fechar carrinho">&times;</button>
+        </div>
+        <div class="carrinho-itens" id="carrinhoItens">
+            <p class="cart-empty-msg">O seu carrinho está vazio.</p>
+        </div>
+        <div class="carrinho-footer">
+            <div class="carrinho-total">
+                <span>Total:</span>
+                <span id="carrinhoTotal">R$ 0,00</span>
+            </div>
+            <button class="btn-finalizar" id="btnFinalizar">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <p class="footer-logo">BondeGames</p>
+                <p class="footer-tagline">O Melhor site para Comprar os Melhores Jogos<br>Com Os Melhores Preços.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Links Rápidos</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Lobby</a></li>
+                    <li><a href="servicos.html">Novidades</a></li>
+                    <li><a href="loja.html">Loja</a></li>
+                    <li><a href="contatos.html">Suporte</a></li>
+                    <li><a href="avaliacoes.html">Feedback</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Siga-nos</h4>
+                <div class="footer-social">
+                    <a href="#" class="footer-social-btn"><i class="fa-brands fa-square-instagram"></i> Instagram</a>
+                    <a href="#" class="footer-social-btn"><i class="fa-brands fa-facebook"></i> Facebook</a>
+                    <a href="#" class="footer-social-btn"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                </div>
+                <div class="footer-address">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Av. Sete de Setembro, 4782<br>Batel, Curitiba – PR<br>CEP 80240-000</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Copyright &copy; 2026 BondeGames — Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
